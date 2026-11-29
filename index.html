@@ -8,15 +8,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dipti Priya weds Amanjee">
 <meta property="og:title" content="Dipti Priya weds Amanjee">
-<meta property="og:url" content="https://diptipriya-mitwpu.github.io/dipti-aman-invitation/friends/">
-<meta property="og:image" content="https://diptipriya-mitwpu.github.io/dipti-aman-invitation/friends/preview.jpg">
+<meta property="og:url" content="https://diptipriya-mitwpu.github.io/dipti-aman-invitation/">
+<meta property="og:image" content="https://diptipriya-mitwpu.github.io/dipti-aman-invitation/preview.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lord Ganesha with the names Dipti Priya and Amanjee, 9th December 2026, Patna">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dipti Priya weds Amanjee">
-<meta name="twitter:image" content="https://diptipriya-mitwpu.github.io/dipti-aman-invitation/friends/preview.jpg">
+<meta name="twitter:image" content="https://diptipriya-mitwpu.github.io/dipti-aman-invitation/preview.jpg">
 <title>Dipti Priya weds Amanjee</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -947,7 +947,7 @@ body.opened.scrolling .fabs{opacity:.4;transition-duration:.25s}
   function volSettable(a){ try{ a.volume = .5; return Math.abs(a.volume - .5) < .01; }catch(e){ return false; } }
   function musicPrepare(){
     try{
-      var a = new Audio('../music.mp3'); a.loop = true; a.preload = 'auto'; music.el = a;
+      var a = new Audio('music.mp3'); a.loop = true; a.preload = 'auto'; music.el = a;
       music.canVol = volSettable(a);                   // iPhone Safari keeps .volume fixed at 1 (read-only), so it cannot fade or mute that way
       a.addEventListener('error', function(){ if (music.el === a) music.el = null; });
       var p;
